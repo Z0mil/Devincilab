@@ -87,6 +87,14 @@ Toute la stack est sous licence libre (OSI) ; un audit de licences fait partie d
 
 > ⚠️ Architecture proposée par le sujet, à confirmer en même temps que la stack.
 
+### Plan réseau
+
+![Plan réseau](docs/architecture/plan-reseau.drawio.svg)
+
+<sub>Schéma modifiable : ouvrir `docs/architecture/plan-reseau.drawio.svg` dans draw.io.</sub>
+
+### Vue d'ensemble
+
 ```mermaid
 flowchart TB
     U([Clients B2C / B2B / Admin]) -->|HTTPS · TLS cert-manager| ING
