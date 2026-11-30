@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "projet": "SDV-Pr_26",
+    "version": 1,
+    "schema": "1.0",
+    "cree_le": "2026-10-30T15:55:45+01:00",
+    "maj_le": "2026-10-30T15:55:45+01:00",
+    "fuseau": "Europe/Paris"
+  },
+  "workflow": {
+    "statuts": [
+      "todo",
+      "in_progress",
+      "in_review",
+      "changes_requested",
+      "done",
+      "blocked",
+      "cancelled"
+    ],
+    "agents": [
+      "orchestrator",
+      "dev",
+      "reviewer"
+    ],
+    "modele": "opencode/big-pickle"
+  },
+  "contexte": {
+    "cdc": {
+      "statut": "en_attente",
+      "chemin": null,
+      "recu_le": null,
+      "resume": null
+    },
+    "stack": null,
+    "contraintes": []
+  },
+  "reprise": {
+    "derniere_session": "2026-10-30T15:55:45+01:00",
+    "tache_courante": null,
+    "prochaine_etape": "En attente du CDC et du contexte projet. Les fournir puis demander à l'orchestrateur de cadrer et découper les tâches.",
+    "blocages": [
+      "CDC non fourni",
+      "Contexte projet non fourni"
+    ]
+  },
+  "decisions": [],
+  "taches": [],
+  "journal": [
+    {
+      "le": "2026-10-30T15:55:45+01:00",
+      "agent": "orchestrator",
+      "tache": null,
+      "action": "init",
+      "details": "Mise en place de l'environnement agentique : orchestrateur + sous-agents dev et reviewer, modèle opencode/big-pickle, skills web, fichier de suivi créé."
+    }
+  ]
+}
