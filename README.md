@@ -1,4 +1,4 @@
-# SDV-Pr_26 — Plateforme e-commerce materielsgaming.com
+# Devincilab — Plateforme e-commerce materielsgaming.com
 
 > Projet d'études **B3 Systèmes & Réseaux** · Sup de Vinci · promotion 2026-2027
 > Mise en situation professionnelle pour la certification **RNCP38478**
@@ -21,7 +21,7 @@
 - [Planning et jalons](#planning-et-jalons)
 - [Évaluation RNCP38478](#évaluation-rncp38478)
 - [Organisation du dépôt](#organisation-du-dépôt)
-- [Environnement agentique (OpenCode)](#environnement-agentique-opencode)
+- [Outils utilisés](#outils-utilisés)
 - [Équipe](#équipe)
 
 ---
@@ -68,6 +68,9 @@ avec un environnement d'exploitation complet (IaC, monitoring, supervision, séc
 
 ## Stack technique
 
+> ⚠️ **Stack proposée par le sujet, pas encore validée par l'équipe.** Elle sera confirmée ou ajustée
+> lors du cadrage.
+
 Toute la stack est sous licence libre (OSI) ; un audit de licences fait partie des livrables.
 
 | Couche | Technologies | Licences |
@@ -82,6 +85,8 @@ Toute la stack est sous licence libre (OSI) ; un audit de licences fait partie d
 > sur AWS/Azure, avec en plus la souveraineté totale des données et l'absence de dépendance fournisseur.
 
 ## Architecture cible
+
+> ⚠️ Architecture proposée par le sujet, à confirmer en même temps que la stack.
 
 ```mermaid
 flowchart TB
@@ -196,41 +201,20 @@ Bonus : qualité du support de présentation (+1) et qualité de l'oral (+1).
 ## Organisation du dépôt
 
 ```
-SDV-Pr_26/
+Devincilab/
 ├── README.md                 ce fichier
 ├── suivi.json                suivi des tâches, décisions et journal horodaté
-├── docs/
-│   └── cdc/                  cahier des charges, contexte projet et annexes
-└── .opencode/                environnement agentique (agents + skills)
-    ├── opencode.json
-    ├── agents/               orchestrator, dev, reviewer
-    └── skills/               web-app-conventions, code-review-web, suivi-taches
+└── docs/
+    └── cdc/                  cahier des charges, contexte projet et annexes
 ```
 
 Les dossiers de code applicatif, d'IaC (Ansible, manifestes k3s) et de documentation technique
 seront ajoutés au fil des phases du projet.
 
-## Environnement agentique (OpenCode)
+## Outils utilisés
 
-Le développement est assisté par une chaîne d'agents [OpenCode](https://opencode.ai) qui fonctionne
-uniquement avec le modèle gratuit `opencode/big-pickle`.
-
-| Agent | Rôle | Droits |
-| --- | --- | --- |
-| `orchestrator` | Cadre le CdC, découpe en tâches, pilote et tient le suivi | Lit tout, écrit uniquement `suivi.json`, lance `dev` et `reviewer` |
-| `dev` | Implémente une tâche, la teste et rend un rapport | Écrit dans le projet (sauf `suivi.json` et `.env`) |
-| `reviewer` | Audite le travail et rend un verdict `PASS` / `CHANGES_REQUESTED` | Lecture seule, plus tests, lint et build |
-
-```
-orchestrator → cadrage → tâches dans suivi.json
-             → dev (brief autosuffisant)
-             → reviewer (périmètre du diff)
-             → CHANGES_REQUESTED ? retour à dev (3 cycles max)
-             → PASS → tâche done → suivi.json mis à jour
-```
-
-Pour reprendre le travail : ouvrir une session OpenCode dans `SDV-Pr_26/` (l'orchestrateur est
-l'agent par défaut), puis dire « Reprends le projet ». Le détail est dans [`.opencode/README.md`](.opencode/README.md).
+Le site web fictif du client materielsgaming.com a été créé avec l'aide de
+[Claude Code](https://claude.com/claude-code), l'assistant de développement d'Anthropic.
 
 ## Équipe
 
@@ -238,9 +222,10 @@ l'agent par défaut), puis dire « Reprends le projet ». Le détail est dans [`
 
 | Membre | Rôle |
 | --- | --- |
-| _À compléter_ | Chef de projet |
-| _À compléter_ | Développeur·se |
-| _À compléter_ | Administrateur·rice systèmes & réseaux |
+| Enzo | Administrateur systèmes & réseaux |
+| Natan | Administrateur systèmes & réseaux |
+| Corentin | Administrateur systèmes & réseaux |
+| Benjamin | Administrateur systèmes & réseaux |
 
 ---
 
