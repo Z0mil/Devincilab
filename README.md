@@ -89,9 +89,17 @@ Toute la stack est sous licence libre (OSI) ; un audit de licences fait partie d
 
 ### Plan réseau
 
-![Plan réseau](docs/architecture/plan-reseau.drawio.svg)
+```mermaid
+flowchart TB
+    NET(["☁️ Internet"])
+    BOX["📡 Modem Routeur FAI"]
+    SRV["🖥️ Serveur physique"]
+    PVE["Proxmox"]
 
-<sub>Schéma modifiable : ouvrir `docs/architecture/plan-reseau.drawio.svg` dans draw.io.</sub>
+    BOX --> NET
+    SRV --> BOX
+    SRV --> PVE
+```
 
 ### Vue d'ensemble
 
