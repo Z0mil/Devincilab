@@ -18,7 +18,6 @@
 - [Stack technique](#stack-technique)
 - [Architecture cible](#architecture-cible)
 - [Sécurité et conformité](#sécurité-et-conformité)
-- [Planning et jalons](#planning-et-jalons)
 - [Évaluation RNCP38478](#évaluation-rncp38478)
 - [Organisation du dépôt](#organisation-du-dépôt)
 - [Outils utilisés](#outils-utilisés)
@@ -148,36 +147,6 @@ flowchart TB
 - **Réseau** : UFW et Fail2ban, réseau interne du LAB
 - **Outillage** : Trivy, UFW, Fail2ban, OpenBao hors cluster
 - **Risques** : grille R01 à R10 chiffrée (menace → impact → contre-mesure)
-
-## Planning et jalons
-
-```mermaid
-gantt
-    title Planning du projet (sept. 2026 → juin 2027)
-    dateFormat YYYY-MM-DD
-    axisFormat %b %Y
-    section Cadrage
-    Besoins, CdC, veille, architecture :a1, 2026-09-01, 2026-10-31
-    section Planification
-    Gantt, ressources, risques, SLA     :a2, 2026-11-01, 2026-11-30
-    section Développement
-    FastAPI, Tailwind, k3s, Docker, tests :a3, 2026-12-01, 2027-02-28
-    section Infra & sécurité
-    Ansible, UFW, Trivy, EFK            :a4, 2027-03-01, 2027-04-30
-    section On-prem & migration
-    Déploiement, comparatif, données    :a5, 2027-05-01, 2027-05-31
-    section Finalisation
-    Tests, documentation, soutenance    :a6, 2027-06-01, 2027-06-30
-```
-
-| Phase | Période | Focus | Jalons |
-| --- | --- | --- | --- |
-| Cadrage | Sept. – oct. | Analyse des besoins, CdC, veille, architecture | **J0** entretien client · **J1** CdC validé |
-| Planification | Nov. | Gantt, ressources, risques, SLA, équipe | **J2** planning validé |
-| Développement | Déc. – fév. | FastAPI, Tailwind, k3s et Docker, tests | **J3** MVP · **J4** application complète |
-| Infra & sécurité | Mars – avr. | Ansible, UFW, Trivy, EFK | **J5** infrastructure sécurisée |
-| On-prem & migration | Mai | Déploiement, comparatif, données | **J6** migration testée |
-| Finalisation | Juin | Tests, documentation, soutenance, client | **J7** livraison finale |
 
 ## Évaluation RNCP38478
 
