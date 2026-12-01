@@ -99,8 +99,19 @@ Toute la stack est sous licence libre (OSI) ; un audit de licences fait partie d
 
 | **Technologies** | **Utilisation** |
 | --- | --- |
+| **Docker** | Création de conteneur pour héberger des services. |
 | **Nginx Proxy Manager** | Permet la gestion des certificats SSL Let's Encrypt et le reverse proxy. |
 | **Nginx** | Il est utilisé pour l'hebergement du serveur Web. |
+
+### Docker 
+
+Liste des services qui tourne dans Docker :
+
+| **Nom du service** | **Conteneur utilisé** |
+| --- | --- |
+| **Nginx** |  |
+| **Nginx Proxy Manager** |  |
+
 
 ### Vue d'ensemble
 
