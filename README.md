@@ -97,6 +97,11 @@ Toute la stack est sous licence libre (OSI) ; un audit de licences fait partie d
   </tr>
 </table>
 
+| **Technologies** | **Utilisation** |
+| --- | --- |
+| **Nginx Proxy Manager** | Permet la gestion des certificats SSL Let's Encrypt et le reverse proxy. |
+| **Nginx** | Il est utilisé pour l'hebergement du serveur Web. |
+
 ### Vue d'ensemble
 
 ```mermaid
